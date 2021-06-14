@@ -1,0 +1,1 @@
+![](file:///home/kstankova/Desktop/three-tire-arhitecture.png)
