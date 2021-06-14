@@ -1,1 +1,1 @@
-![](file:///home/kstankova/Desktop/three-tire-arhitecture.png)
+![](https://user-images.githubusercontent.com/61245718/121930180-bf8e9a80-cd4a-11eb-9f48-6bf552df4e53.png)
